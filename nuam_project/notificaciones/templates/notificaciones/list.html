@@ -1,0 +1,12 @@
+{% extends 'base.html' %}
+{% block content %}
+<h2>Notificaciones</h2>
+<ul>
+{% for notif in notificaciones %}
+    <li class="{% if not notif.leida %}unread{% endif %}">
+        <strong>{{ notif.tipo|upper }}</strong>: {{ notif.mensaje }} 
+        <small>({{ notif.fecha_envio }})</small>
+    </li>
+{% endfor %}
+</ul>
+{% endblock %}

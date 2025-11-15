@@ -1,0 +1,17 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+}
+
+header img {
+    vertical-align: middle;
+    margin-right: 10px;
+}
+
+button {
+    background-color: #005c93;
+    color: #fff;
+    border: none;
+    padding: 8px 16px;
+    cursor: pointer;
+}

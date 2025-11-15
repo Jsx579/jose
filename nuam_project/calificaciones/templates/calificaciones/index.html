@@ -1,0 +1,22 @@
+{% extends 'base.html' %}
+{% block content %}
+<h2>Listado de Calificaciones</h2>
+<table>
+    <thead>
+        <tr><th>ID</th><th>Usuario</th><th>Emisor</th><th>Año</th><th>Monto</th><th>Estado</th><th>Fecha</th></tr>
+    </thead>
+    <tbody>
+    {% for cal in calificaciones %}
+        <tr>
+            <td>{{ cal.id }}</td>
+            <td>{{ cal.usuario.username }}</td>
+            <td>{{ cal.emisor }}</td>
+            <td>{{ cal.anio }}</td>
+            <td>{{ cal.monto }}</td>
+            <td>{{ cal.estado }}</td>
+            <td>{{ cal.fecha }}</td>
+        </tr>
+    {% endfor %}
+    </tbody>
+</table>
+{% endblock %}
